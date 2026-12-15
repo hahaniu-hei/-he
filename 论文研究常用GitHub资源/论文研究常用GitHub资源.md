@@ -26,7 +26,7 @@
 | MarkText | [marktext/marktext](https://github.com/marktext/marktext) | 简洁的 Markdown 写作编辑器，适合先写 Markdown 再转成 Word。 |
 | Zettlr | [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) | Markdown 写作与文献引用工作台，适合长篇论文写作。 |
 | Logseq | [logseq/logseq](https://github.com/logseq/logseq) | 大纲式知识管理与笔记工具，适合整理选题、思路和文献笔记。 |
-| Vale | [errata-ai/vale](https://github.com/errata-ai/vale) | 英文写作风格/语法检查工具，可自定义规则，适合英文摘要和英文论文。 |
+| Vale | [vale-cli/vale](https://github.com/vale-cli/vale) | 英文写作风格/语法检查工具，可自定义规则，适合英文摘要和英文论文。 |
 | LanguageTool | [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) | 多语言拼写和语法检查工具，可检查英文写作错误。 |
 | Git | [git/git](https://github.com/git/git) | 版本控制工具，可记录论文和代码的修改历史（配合 GitHub 使用）。 |
 
@@ -60,8 +60,8 @@
 | 项目 | GitHub 仓库 | 主要用途 |
 |---|---|---|
 | MinerU | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 把 PDF/Office 文档转换成 Markdown/JSON，能保留公式、表格和结构。 |
-| Marker | [VikParuchuri/marker](https://github.com/VikParuchuri/marker) | 将 PDF 转换为 Markdown/JSON，适合提取论文文字和公式。 |
-| PDFMathTranslate | [Byaidu/PDFMathTranslate](https://github.com/Byaidu/PDFMathTranslate) | 翻译学术 PDF 并尽量保留排版和公式，适合阅读英文文献。 |
+| Marker | [datalab-to/marker](https://github.com/datalab-to/marker) | 将 PDF 转换为 Markdown/JSON，适合提取论文文字和公式。 |
+| PDFMathTranslate | [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | 翻译学术 PDF 并尽量保留排版和公式，适合阅读英文文献。 |
 | Umi-OCR | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | 免费离线 OCR，支持截图和扫描 PDF，中文识别方便。 |
 | pdfplumber | [jsvine/pdfplumber](https://github.com/jsvine/pdfplumber) | 提取 PDF 中的文字、表格、坐标等信息，适合批量处理文献。 |
 | PyMuPDF | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | PDF 提取、渲染和编辑的 Python 库；也可用于文档解析。 |
